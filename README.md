@@ -43,12 +43,13 @@ GEMINI_API_KEY=your_gemini_api_key_here
 *Note: If no API key is provided, DIGITAL ALIBI automatically engages its built-in Deterministic Forensic Engine so judges and evaluators can explore the entire workflow offline.*
 
 ### 4. Run the Application
+Streamlit link: https://piya-mlh-digital-alibi-4jhexyqqvajmmkmpahiupb.streamlit.app/
 Launch the Streamlit app:
 ```bash
 streamlit run app.py
 ```
 Open your browser at `http://localhost:8503` and click **"⚡ Without Sign In"** to immediately open the full forensics dashboard.
- Local URL: http://localhost:8501
+ 
 ---
 
 ##  Legal & Ethical Safeguard
