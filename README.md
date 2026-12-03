@@ -48,7 +48,7 @@ Launch the Streamlit app:
 streamlit run app.py
 ```
 Open your browser at `http://localhost:8503` and click **"⚡ Without Sign In"** to immediately open the full forensics dashboard.
-
+ Local URL: http://localhost:8501
 ---
 
 ##  Legal & Ethical Safeguard
